@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>School Events | Fortunesland International School</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #eaf6ff;
+            color: #222;
+        }
+
+        header {
+            background: #003366;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header p {
+            color: #addfff;
+            font-style: italic;
+        }
+
+        nav {
+            background: #87cefa;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #003366;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 8px;
+            display: inline-block;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(#c7eaff, white);
+        }
+
+        .hero h2 {
+            color: #003366;
+            font-size: 32px;
+        }
+
+        .events {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 25px;
+        }
+
+        .event-card {
+            background: white;
+            width: 280px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px #ccdce8;
+        }
+
+        .event-banner {
+            background: #003366;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            font-size: 40px;
+        }
+
+        .event-content {
+            padding: 20px;
+        }
+
+        .event-content h3 {
+            color: #003366;
+        }
+
+        .date {
+            color: #0879c9;
+            font-weight: bold;
+        }
+
+        .register {
+            background: white;
+            max-width: 650px;
+            margin: 25px auto;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px #ccdce8;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-top: 6px;
+            border: 1px solid #9bcbe8;
+            border-radius: 5px;
+        }
+
+        button {
+            background: #003366;
+            color: white;
+            padding: 13px;
+            border: none;
+            border-radius: 5px;
+            margin-top: 20px;
+            width: 100%;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #0879c9;
+        }
+
+        #message {
+            color: #003366;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #003366;
+            color: white;
+            text-align: center;
+            padding: 22px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+            .hero h2 {
+                font-size: 26px;
+            }
+
+            .register {
+                margin: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>FORTUNESLAND INTERNATIONAL SCHOOL</h1>
+    <p>Education Is Fortune</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="programmes.html">Programmes</a>
+    <a href="admissions.html">Admissions</a>
+    <a href="contact.html">Contact</a>
+    <a href="events.html">Events</a>
+    <a href="login.html">Login</a>
+</nav>
+
+<section class="hero">
+    <h2>Our School Events</h2>
+    <p>Learning, Celebrating and Growing Together!</p>
+    <p>Discover activities that bring our school community together.</p>
+</section>
+
+<section class="events">
+
+    <div class="event-card">
+        <div class="event-banner">📚</div>
+        <div class="event-content">
+            <h3>Inter-House Sports</h3>
+            <p class="date">Date: To Be Announced</p>
+            <p>Students participate in sporting competitions, teamwork and fitness activities.</p>
+        </div>
+    </div>
+
+    <div class="event-card">
+        <div class="event-banner">🎓</div>
+        <div class="event-content">
+            <h3>Graduation Ceremony</h3>
+            <p class="date">Date: To Be Announced</p>
+            <p>A celebration of students' achievements and educational progress.</p>
+        </div>
+    </div>
+
+    <div class="event-card">
+        <div class="event-banner">🎭</div>
+        <div class="event-content">
+            <h3>Cultural Day</h3>
+            <p class="date">Date: To Be Announced</p>
+            <p>Celebrating Nigerian culture, traditional clothing, music, food and heritage.</p>
+        </div>
+    </div>
+
+    <div class="event-card">
+        <div class="event-banner">🏆</div>
+        <div class="event-content">
+            <h3>Prize-Giving Day</h3>
+            <p class="date">Date: To Be Announced</p>
+            <p>Recognising academic excellence, good character and outstanding achievements.</p>
+        </div>
+    </div>
+
+    <div class="event-card">
+        <div class="event-banner">🎉</div>
+        <div class="event-content">
+            <h3>End-of-Term Party</h3>
+            <p class="date">Date: To Be Announced</p>
+            <p>An opportunity for students and staff to celebrate the end of the school term.</p>
+        </div>
+    </div>
+
+    <div class="event-card">
+        <div class="event-banner">📝</div>
+        <div class="event-content">
+            <h3>Open Day</h3>
+            <p class="date">Date: To Be Announced</p>
+            <p>Parents can meet teachers and learn about students' progress and school activities.</p>
+        </div>
+    </div>
+
+</section>
+
+<section class="register">
+    <h2>Event Enquiry Form</h2>
+    <p>Complete this form to enquire about a school event.</p>
+
+    <form id="eventForm">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" required>
+
+        <label for="event">Select Event</label>
+        <select id="event" required>
+            <option value="">Choose an event</option>
+            <option>Inter-House Sports</option>
+            <option>Graduation Ceremony</option>
+            <option>Cultural Day</option>
+            <option>Prize-Giving Day</option>
+            <option>End-of-Term Party</option>
+            <option>Open Day</option>
+        </select>
+
+        <label for="details">Message</label>
+        <textarea id="details" rows="4"
+            placeholder="Write your enquiry here"></textarea>
+
+        <button type="submit">Submit Enquiry</button>
+    </form>
+
+    <p id="message"></p>
+</section>
+
+<footer>
+    <p>Fortunesland International School</p>
+    <p>12 &amp; 14 Adeyemo Bus-Stop, behind Oluyole Extension, Ibadan.</p>
+    <p>Education Is Fortune</p>
+    <p>&copy; 2026 Fortunesland International School</p>
+</footer>
+
+<script>
+    document.getElementById("eventForm").addEventListener(
+        "submit", function(event) {
+            event.preventDefault();
+
+            document.getElementById("message").textContent =
+                "Thank you for your enquiry! This demo does not send or save submissions. Please contact the school to confirm your enquiry.";
+
+            this.reset();
+        }
+    );
+</script>
+
+</body>
+</html>
