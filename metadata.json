@@ -1,0 +1,6 @@
+{
+  "name": "Truth or Dare Party Edition",
+  "description": "Party game with curated teenager and adult categories, custom question submission, interactive bottle spinner, and live score tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
